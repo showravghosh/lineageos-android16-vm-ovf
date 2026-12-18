@@ -1,0 +1,5 @@
+Android 16 (LineageOS 23.2) virtual machine for VMware, VirtualBox and QEMU
+Copyright 2026 Showrav Ghosh
+
+This project contains patches, scripts and packaging for LineageOS,
+which is licensed under the Apache License 2.0.
